@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TDK Sarana Informatika</title>
+    <meta name="description"
+        content="TDK Sarana Informatika - Specializing in Website Development, Network Configuration, and Information Systems.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Background Canvas -->
+    <canvas id="bgCanvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i class="ph ph-hexagon"></i>
+                <span>Techno Dev Kediri</span>
+            </a>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu">
+                <i class="ph ph-list"></i>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact" class="btn btn-outline">Contact Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="badge">Tech-Driven Solutions</div>
+                <h1 class="hero-title">TDK Sarana<br><span>Informatika</span></h1>
+                <p class="hero-subtitle">
+                    Memberdayakan bisnis Anda dengan pengembangan situs web kelas atas, konfigurasi jaringan, dan sistem
+                    TI yang komprehensif. Selamat datang di masa depan konektivitas.
+                </p>
+                <div class="hero-actions">
+                    <a href="#services" class="btn btn-primary">Discover Services</a>
+                    <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <!-- Decorative Code Window or Visual Element -->
+                <div class="glass-card visual-card float-anim">
+                    <div class="card-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                    </div>
+                    <div class="card-body">
+                        <code>
+                            <span class="keyword">import</span> { Future } <span class="keyword">from</span> 'tdk-networks';<br><br>
+                            <span class="keyword">const</span> system = <span class="keyword">new</span> Future();<br>
+                            system.<span class="method">initialize</span>({<br>
+                            &nbsp;&nbsp;speed: <span class="string">'ultra'</span>,<br>
+                            &nbsp;&nbsp;security: <span class="string">'max'</span><br>
+                            });<br><br>
+                            system.<span class="method">deploy</span>();
+                        </code>
+                        <div class="status-bar">
+                            <i class="ph ph-check-circle fill-green"></i> <span>System Online</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="decorative-blur blur-1"></div>
+                <div class="decorative-blur blur-2"></div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll Down</span>
+            <i class="ph ph-arrow-down"></i>
+        </div>
+    </header>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header text-center reveal-up">
+                <h2 class="section-title">Our Expertise. <br><span>What We Do Best.</span></h2>
+                <p class="section-desc">Memberikan solusi teknis tangguh yang disesuaikan dengan kebutuhan Anda secara
+                    tepat.</p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card reveal-up" style="--delay: 0.1s">
+                    <div class="icon-box">
+                        <i class="ph ph-browser"></i>
+                    </div>
+                    <h3>Website Development</h3>
+                    <p>Membangun situs web modern, berperforma tinggi, dan terukur yang dirancang untuk meningkatkan
+                        kehadiran digital dan operasi bisnis Anda.</p>
+                    <a href="#" class="learn-more">Learn more <i class="ph ph-arrow-right"></i></a>
+                    <div class="card-glow"></div>
+                </div>
+                <!-- Service 2 -->
+                <div class="service-card reveal-up" style="--delay: 0.2s">
+                    <div class="icon-box">
+                        <i class="ph ph-graph"></i>
+                    </div>
+                    <h3>Network Configuration</h3>
+                    <p>Pengaturan ahli jaringan tingkat perusahaan yang memastikan waktu aktif maksimal, kecepatan super
+                        cepat, dan keamanan tanpa kompromi.</p>
+                    <a href="#" class="learn-more">Learn more <i class="ph ph-arrow-right"></i></a>
+                    <div class="card-glow"></div>
+                </div>
+                <!-- Service 3 -->
+                <div class="service-card reveal-up" style="--delay: 0.3s">
+                    <div class="icon-box">
+                        <i class="ph ph-wifi-high"></i>
+                    </div>
+                    <h3>WiFi Installation</h3>
+                    <p>Penerapan profesional infrastruktur jaringan nirkabel untuk jangkauan tanpa batas di kantor dan
+                        tempat berskala besar.</p>
+                    <a href="#" class="learn-more">Learn more <i class="ph ph-arrow-right"></i></a>
+                    <div class="card-glow"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <h2 class="section-title">Robust Systems <br><span>For Your Infrastructure.</span></h2>
+                <p class="section-desc">Jelajahi produk khusus kami yang dirancang untuk kinerja puncak.</p>
+            </div>
+
+            <div class="products-container">
+                <div class="product-item reveal-left" style="--delay: 0.1s">
+                    <div class="product-content">
+                        <div class="product-icon"><i class="ph ph-plugs-connected"></i></div>
+                        <h3>OLT Provisioning Systems</h3>
+                        <p>Sederhanakan manajemen Optical Line Terminals Anda dengan platform penyediaan canggih kami
+                            yang dirancang untuk ISP.</p>
+                    </div>
+                    <div class="product-bg"></div>
+                </div>
+
+                <div class="product-item reveal-left" style="--delay: 0.2s">
+                    <div class="product-content">
+                        <div class="product-icon"><i class="ph ph-activity"></i></div>
+                        <h3>Network Monitoring Systems</h3>
+                        <p>Alat pemantauan komprehensif untuk melacak switch, router, OLT, dan infrastruktur penting
+                            lainnya secara real-time.</p>
+                    </div>
+                    <div class="product-bg"></div>
+                </div>
+
+                <div class="product-item reveal-left" style="--delay: 0.3s">
+                    <div class="product-content">
+                        <div class="product-icon"><i class="ph ph-megaphone"></i></div>
+                        <h3>Marketing Websites</h3>
+                        <p>Halaman arahan berkonversi tinggi dan situs pemasaran yang dirancang untuk memikat audiens
+                            Anda dan mendorong pertumbuhan yang nyata.</p>
+                    </div>
+                    <div class="product-bg"></div>
+                </div>
+
+                <div class="product-item reveal-left" style="--delay: 0.4s">
+                    <div class="product-content">
+                        <div class="product-icon"><i class="ph ph-database"></i></div>
+                        <h3>Information Systems</h3>
+                        <p>Manajemen data dan sistem informasi yang dibuat khusus agar terintegrasi dengan sempurna ke
+                            dalam alur kerja internal Anda.</p>
+                    </div>
+                    <div class="product-bg"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Supported By / Partners Marquee -->
+    <section class="partners">
+        <div class="container">
+            <p class="partners-label text-center">Supported By</p>
+            <div class="marquee-wrapper">
+                <div class="marquee">
+                    <div class="partner-logo"><i class="ph-fill ph-database"></i> Lexxa Data Indonusa</div>
+                    <div class="partner-logo"><i class="ph-fill ph-broadcast"></i> Kilo Media Nusantara</div>
+                    <div class="partner-logo"><i class="ph-fill ph-globe"></i> APJII</div>
+                    <div class="partner-logo"><i class="ph-fill ph-hard-drives"></i> Omadata</div>
+                    <div class="partner-logo"><i class="ph-fill ph-network"></i> NCIX</div>
+                    <!-- Duplicate for infinite scroll -->
+                    <div class="partner-logo"><i class="ph-fill ph-database"></i> Lexxa Data Indonusa</div>
+                    <div class="partner-logo"><i class="ph-fill ph-broadcast"></i> Kilo Media Nusantara</div>
+                    <div class="partner-logo"><i class="ph-fill ph-globe"></i> APJII</div>
+                    <div class="partner-logo"><i class="ph-fill ph-hard-drives"></i> Omadata</div>
+                    <div class="partner-logo"><i class="ph-fill ph-network"></i> NCIX</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map & Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info reveal-left">
+                    <h2 class="section-title">Ready to <span>Upgrade?</span></h2>
+                    <p class="contact-desc">Hubungi kami hari ini untuk mendiskusikan kebutuhan infrastruktur, situs
+                        web, atau jaringan Anda. Kami di sini untuk membangun masa depan bersama Anda.</p>
+
+                    <ul class="contact-details">
+                        <li>
+                            <div class="icon"><i class="ph ph-map-pin"></i></div>
+                            <div>
+                                <h4>Headquarters</h4>
+                                <p>Krajan, Tales Village, Ngadiluwih District, Kediri Regency, East Java 64171,
+                                    Indonesia</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="icon"><i class="ph ph-envelope"></i></div>
+                            <div>
+                                <h4>Email Us</h4>
+                                <p>herrysetiawan074@gmail.com</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="icon"><i class="ph ph-phone"></i></div>
+                            <div>
+                                <h4>Call Us</h4>
+                                <p>+62 896-8547-2865</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="contact-map glass-panel reveal-up">
+                    <iframe src="https://maps.google.com/maps?q=-7.9267245,111.9769974&hl=en&z=14&output=embed"
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <i class="ph ph-hexagon"></i>
+                        <span>TDK Sarana</span>
+                    </a>
+                    <p>Memimpin arah dalam transformasi digital dan keandalan jaringan di seluruh negeri.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Connect</h4>
+                    <div class="social-icons">
+                        <a href="https://linkedin.com/in/hery-setiawan-0241b6296" target="_blank"><i
+                                class="ph ph-linkedin-logo"></i></a>
+                        <a href="https://instagram.com/herry_staz_cherry/" target="_blank"><i
+                                class="ph ph-instagram-logo"></i></a>
+                        <a href="https://www.facebook.com/people/Stz-Herry/61565931461588/" target="_blank"><i
+                                class="ph ph-facebook-logo"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 TDK Sarana Informatika. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+
+</html>
